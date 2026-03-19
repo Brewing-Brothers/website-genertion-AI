@@ -1,0 +1,8 @@
+{
+  "name": "saas-funnel",
+  "version": "1.0",
+  "description": "SaaS/software funnel recipe — reference for future client websites",
+  "status": "Reference only — not for Brewing Brothers",
+  "sections": ["hero", "benefits", "social-proof", "pricing", "faq", "cta"],
+  "notes": "Standard SaaS conversion pattern. Useful when building next client site after BB."
+}

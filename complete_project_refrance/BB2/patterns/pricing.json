@@ -1,0 +1,38 @@
+{
+  "pattern": "pricing",
+  "version": "1.0",
+  "purpose": "Product offer stack — increases perceived value — CF-P3",
+  "cf_equivalent": "CF-P3 Offer Stack",
+  "brewing_brothers_fit": 5,
+  "status": "PARTIAL — needs real Stripe Price IDs",
+  "placement": "After testimonials — never before social proof",
+  "elements": ["product_name", "price", "per_unit_price", "value_note", "badge", "cta_button"],
+  "tiers": [
+    { "name": "Single Bottle", "placeholder_price": "$12", "per": "$12/bottle", "note": "Best intro — try before committing", "badge": null },
+    { "name": "6-Pack", "placeholder_price": "$64", "per": "$10.67/bottle", "note": "Most popular — better value per bottle", "badge": "MOST POPULAR" },
+    { "name": "12-Pack", "placeholder_price": "$119", "per": "$9.92/bottle", "note": "Best value — stock up, free shipping", "badge": "BEST VALUE" }
+  ],
+  "rules": [
+    "Middle tier = anchor — highlight as Most Popular with colored border",
+    "Show per-bottle price on multi-packs to emphasize savings",
+    "CTA on each card: Order Now — triggers Stripe Checkout",
+    "Shipping note below grid: USA only",
+    "Never show pricing before social proof (testimonials)"
+  ],
+  "stripe_integration": {
+    "status": "pending",
+    "env_vars_needed": ["STRIPE_SECRET_KEY", "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY"],
+    "next_step": "Create products in Stripe Dashboard → get price IDs → add to each tier"
+  },
+  "tailwind_structure": {
+    "grid": "grid gap-5 sm:grid-cols-3 mt-6",
+    "card": "relative rounded-2xl border-2 p-6 flex flex-col bg-white",
+    "card_featured": "border-amber-600 shadow-lg",
+    "card_normal": "border-slate-200",
+    "badge": "absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full text-xs font-bold bg-amber-600 text-white",
+    "price": "mt-2 text-3xl font-black text-amber-800",
+    "per_unit": "text-xs text-slate-500",
+    "cta": "w-full px-4 py-3 rounded-xl font-bold bg-amber-700 text-white hover:bg-amber-800"
+  },
+  "sources": ["CF-P3", "GetResponse product funnel — pricing step", "BB_PDF6"]
+}

@@ -1,0 +1,31 @@
+{
+  "pattern": "testimonials",
+  "version": "1.0",
+  "purpose": "Social proof block — reduce purchase hesitation — CF-P4",
+  "cf_equivalent": "CF-P4 Social Proof Block",
+  "brewing_brothers_fit": 5,
+  "status": "BUILT — placeholder data, needs real customer reviews",
+  "placement": "BEFORE pricing — NEVER after. Proof before ask.",
+  "elements": ["star_rating", "quote", "customer_name", "location", "product_purchased"],
+  "rules": [
+    "Always place BEFORE pricing section",
+    "Include customer location — builds local trust for CA customers",
+    "3 testimonials minimum, 5 maximum for MVP",
+    "Include product purchased — specificity = credibility",
+    "Star rating: only show if 5 stars"
+  ],
+  "example_entries": [
+    { "quote": "Best juice I've had. You can taste the freshness the second you open it.", "name": "Sarah M.", "location": "Sacramento, CA", "product": "6-Pack", "stars": 5 },
+    { "quote": "Finally a local juice worth driving for. The cold-press process is real.", "name": "James T.", "location": "Orangevale, CA", "product": "12-Pack", "stars": 5 },
+    { "quote": "Ordered twice already. My whole family loves it.", "name": "Lisa R.", "location": "Folsom, CA", "product": "12-Pack", "stars": 5 }
+  ],
+  "tailwind_structure": {
+    "grid": "grid gap-5 md:grid-cols-3 mt-8",
+    "card": "rounded-2xl border border-amber-100 bg-amber-50 p-6",
+    "stars": "text-amber-500 text-lg mb-3",
+    "quote": "text-slate-700 italic text-sm leading-relaxed",
+    "name": "font-bold text-amber-900 text-sm mt-4",
+    "meta": "text-xs text-slate-500"
+  },
+  "sources": ["CF-P4", "GetResponse — testimonial block", "BB_PDF6 Section 4"]
+}

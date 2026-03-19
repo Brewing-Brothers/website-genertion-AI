@@ -1,0 +1,48 @@
+{
+  "pattern": "testimonials",
+  "purpose": "Social proof \u2014 reduce purchase hesitation before price reveal",
+  "cf_equivalent": "CF-P4 Social Proof Block",
+  "status": "LIVE (placeholder data) \u2014 needs real customer quotes",
+  "placement": "BEFORE pricing section \u2014 never after",
+  "rules": [
+    "Place BEFORE Order section \u2014 proof before ask",
+    "Include customer location \u2014 builds local trust for CA customers",
+    "3 testimonials minimum, 5 maximum for MVP",
+    "Include product purchased \u2014 specificity = credibility",
+    "Sacramento/Orangevale/Folsom area names = highest trust"
+  ],
+  "placeholder_entries": [
+    {
+      "quote": "Best juice I've had. You can taste the freshness.",
+      "name": "Sarah M.",
+      "location": "Sacramento, CA",
+      "product": "6-Pack",
+      "stars": 5
+    },
+    {
+      "quote": "Finally a local juice brand worth driving for.",
+      "name": "James T.",
+      "location": "Orangevale, CA",
+      "product": "12-Pack",
+      "stars": 5
+    },
+    {
+      "quote": "Ordered twice already. Family loves it.",
+      "name": "Lisa R.",
+      "location": "Folsom, CA",
+      "product": "12-Pack",
+      "stars": 5
+    }
+  ],
+  "tailwind_structure": {
+    "grid": "grid gap-6 md:grid-cols-3 mt-8",
+    "card": "rounded-2xl border border-amber-100 bg-amber-50 p-6",
+    "quote": "text-slate-700 italic",
+    "name": "font-semibold mt-3 text-amber-900",
+    "location": "text-sm text-slate-500"
+  },
+  "brewing_brothers_fit": 5,
+  "conversion_impact": "HIGH",
+  "phase": 1,
+  "action_needed": "GET 3 REAL CUSTOMER TESTIMONIALS FROM CLIENT"
+}

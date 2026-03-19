@@ -1,0 +1,33 @@
+{
+  "pattern": "cta",
+  "version": "1.0",
+  "purpose": "Drive conversion at every scroll depth — CF-P8 Sticky + Repeated CTAs",
+  "cf_equivalent": "CF-P8 Sticky CTA Bar + CF CTA Repetition Rule",
+  "brewing_brothers_fit": 5,
+  "status": "HERO + FINAL CTA LIVE — sticky bar and mid-page repeats implemented",
+  "placements": [
+    { "location": "Hero — above fold", "text": "Order Now — Ships USA", "style": "primary", "status": "LIVE" },
+    { "location": "Hero — above fold", "text": "Reserve Pickup · Pay On Site", "style": "secondary", "status": "LIVE" },
+    { "location": "After testimonials", "text": "Order Now →", "style": "primary", "status": "LIVE" },
+    { "location": "After testimonials", "text": "Reserve Pickup", "style": "secondary", "status": "LIVE" },
+    { "location": "After pricing", "text": "Prefer local pickup? Reserve below →", "style": "secondary", "status": "LIVE" },
+    { "location": "Final CTA section", "text": "Order Now — Ships USA", "style": "primary-inverted", "status": "LIVE" },
+    { "location": "Final CTA section", "text": "Reserve Pickup (Free)", "style": "secondary-inverted", "status": "LIVE" },
+    { "location": "Sticky mobile bar", "text": "Order Now / Reserve Pickup", "style": "dual-floating", "status": "LIVE" }
+  ],
+  "rules": [
+    "Repeat primary CTA after EVERY major section",
+    "Sticky mobile bar: fixed bottom on mobile only (md:hidden on desktop)",
+    "Never more than 2 CTAs visible at once",
+    "Order Now = amber-700 (primary). Reserve Pickup = white/bordered (secondary)",
+    "Sticky bar only appears after 400px scroll"
+  ],
+  "sticky_bar": {
+    "trigger": "window.scrollY > 400",
+    "position": "fixed bottom-0 left-0 right-0 z-50",
+    "mobile_only": true,
+    "transition": "translate-y-0 / translate-y-full via duration-300",
+    "bg": "bg-amber-800"
+  },
+  "sources": ["CF-P8", "GetResponse sticky CTA", "BB_PDF6 Section 4"]
+}

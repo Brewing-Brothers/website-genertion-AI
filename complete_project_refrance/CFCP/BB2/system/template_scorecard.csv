@@ -1,0 +1,8 @@
+template_id,source,page_type,primary_cta,hero_section,offer_stack,trust_section,faq_section,checkout_flow,upsell_flow,mobile_responsive_score,edit_simplicity_score,conversion_structure_score,clickfunnels_similarity_score,brewing_brothers_fit_score,notes
+TEMPLATE_001,landingi.com,Landing Page,Order Now,YES,YES,YES,YES,YES,NO,5,4,5,4,5,Strong funnel structure — product-focused — best BB fit
+TEMPLATE_002,html5up.net (Landed),Landing Page,Order Now,YES,YES,NO,NO,YES,NO,4,5,4,3,4,Good hero + CTA — weak trust block — free CCA license
+TEMPLATE_003,html5up.net (Editorial),Content Page,Learn More,YES,NO,YES,NO,NO,NO,3,4,3,2,3,Content heavy — needs full conversion rebuild — reference only
+TEMPLATE_004,getresponse.com,Sales Funnel,Buy Now,YES,YES,YES,YES,YES,YES,5,3,5,5,5,Platform-study only — screenshot for pattern extraction — do not copy code
+TEMPLATE_005,html5up.net (Phantom),Landing Page,Get Started,YES,YES,NO,NO,YES,NO,4,4,4,3,4,Grid features — clean layout — good conversion potential
+TEMPLATE_006,themewagon.com (LearnHub),Product Page,Order Now,YES,YES,YES,YES,YES,NO,4,3,4,4,4,Full funnel sections — requires significant copy rewrite for BB
+TEMPLATE_007,activecampaign.com,Email Template,Click Here,YES,NO,YES,NO,NO,NO,5,5,3,2,4,Email pattern only — welcome + nurture sequences — study only

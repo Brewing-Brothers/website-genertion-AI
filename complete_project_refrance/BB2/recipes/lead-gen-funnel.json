@@ -1,0 +1,29 @@
+{
+  "name": "lead-gen-funnel",
+  "version": "1.0",
+  "description": "Email capture funnel — use for Brewing Brothers discount/newsletter list",
+  "cf_equivalent": "CF-P2 Lead Magnet Gate",
+  "status": "Phase 4 — DO NOT BUILD before Stripe is live",
+  "sections": ["hero", "lead-magnet-offer", "email-capture-form", "confirmation"],
+  "lead_magnet_options": [
+    "10% off first order",
+    "Free juice recipe PDF",
+    "Notify me when Order Now goes live"
+  ],
+  "email_form": {
+    "fields": ["email"],
+    "field_count": 1,
+    "cta_text": "Get My Discount",
+    "trigger": "exit-intent OR 30-second delay",
+    "api_endpoint": "/api/subscribe",
+    "backend": "MailerLite free tier (1,000 contacts, 12,000 emails/month)"
+  },
+  "email_sequence_after_capture": [
+    { "delay": "immediate", "subject": "Your 10% discount code — Brewing Brothers", "type": "transactional" },
+    { "delay": "day_3",     "subject": "How our juice gets made", "type": "nurture" },
+    { "delay": "day_7",     "subject": "Your neighbors in Orangevale are loving it", "type": "social_proof" },
+    { "delay": "day_14",    "subject": "Last chance — this week's batch closing soon", "type": "urgency" }
+  ],
+  "platform": "MailerLite (free tier) or Brevo (free tier)",
+  "dependency": "Stripe must be live first — otherwise no product to sell to captured emails"
+}

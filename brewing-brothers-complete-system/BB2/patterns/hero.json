@@ -1,0 +1,28 @@
+{
+  "pattern": "hero",
+  "version": "1.0",
+  "purpose": "Top funnel attention + immediate action — CF-P1 Squeeze Page Hero",
+  "cf_equivalent": "CF-P1",
+  "brewing_brothers_fit": 5,
+  "status": "LIVE",
+  "placement": "Top of page — above fold",
+  "elements": ["badge", "headline", "subheadline", "primary_cta", "secondary_cta", "trust_line"],
+  "rules": [
+    "Primary CTA above fold — always",
+    "Max 2 CTAs: Order Now (primary) + Reserve Pickup (secondary)",
+    "No navigation links — remove escape routes",
+    "Location trust tag: USA shipping + Orangevale pickup",
+    "Headline must communicate brand + product in 6 words or fewer"
+  ],
+  "tailwind_structure": {
+    "container": "rounded-3xl p-8 sm:p-12 bg-white border border-amber-200",
+    "badge": "inline-flex w-fit px-3 py-1 rounded-full text-sm font-medium bg-amber-100 text-amber-800",
+    "headline": "text-4xl sm:text-5xl font-bold leading-tight text-amber-900",
+    "subheadline": "text-lg text-slate-700 leading-relaxed",
+    "cta_primary": "px-8 py-4 rounded-2xl font-bold text-lg bg-amber-700 hover:bg-amber-800 text-white shadow-lg",
+    "cta_secondary": "px-8 py-4 rounded-2xl font-bold text-lg border-2 border-amber-700 text-amber-800 bg-white hover:bg-amber-50",
+    "trust_line": "text-sm text-slate-500"
+  },
+  "conversion_notes": "Single dominant CTA above fold reduces decision paralysis. Secondary CTA captures pickup-preference users who won't ship.",
+  "sources": ["CF-P1", "GetResponse Full Sales Funnel — hero step", "Landingi product templates"]
+}

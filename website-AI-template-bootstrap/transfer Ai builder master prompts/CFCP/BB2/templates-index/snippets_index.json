@@ -1,0 +1,83 @@
+{
+  "last_updated": "2026-03",
+  "total_snippets": 11,
+  "snippets": [
+    {
+      "name": "cta-button-primary",
+      "category": "conversion",
+      "framework": "tailwind",
+      "status": "LIVE",
+      "usage": "Order Now button \u2014 amber-700"
+    },
+    {
+      "name": "cta-button-secondary",
+      "category": "conversion",
+      "framework": "tailwind",
+      "status": "LIVE",
+      "usage": "Reserve Pickup \u2014 white/bordered"
+    },
+    {
+      "name": "pickup-reservation-form",
+      "category": "lead-capture",
+      "framework": "tailwind",
+      "status": "LIVE",
+      "usage": "4-field form \u2192 /api/reserve-pickup"
+    },
+    {
+      "name": "testimonial-card",
+      "category": "social-proof",
+      "framework": "tailwind",
+      "status": "LIVE (placeholder)",
+      "usage": "3-card grid \u2014 amber-50 bg"
+    },
+    {
+      "name": "pricing-tier-card",
+      "category": "conversion",
+      "framework": "tailwind",
+      "status": "PARTIAL",
+      "usage": "3 pricing cards \u2014 MOST POPULAR badge on middle"
+    },
+    {
+      "name": "trust-badge-row",
+      "category": "trust",
+      "framework": "tailwind",
+      "status": "LIVE",
+      "usage": "5 badges in flex row \u2014 amber-100 bg"
+    },
+    {
+      "name": "urgency-countdown-bar",
+      "category": "urgency",
+      "framework": "react-hooks",
+      "status": "LIVE",
+      "usage": "8hr live countdown \u2014 amber-900 bg"
+    },
+    {
+      "name": "sticky-mobile-cta",
+      "category": "conversion",
+      "framework": "tailwind",
+      "status": "LIVE",
+      "usage": "Fixed bottom \u2014 md:hidden \u2014 appears at 400px scroll"
+    },
+    {
+      "name": "faq-accordion",
+      "category": "objection-handling",
+      "framework": "react-hooks",
+      "status": "LIVE",
+      "usage": "6 questions with expand/collapse"
+    },
+    {
+      "name": "thank-you-page",
+      "category": "confirmation",
+      "framework": "nextjs",
+      "status": "LIVE",
+      "usage": "Handles type=pickup and type=order"
+    },
+    {
+      "name": "apps-script-webhook",
+      "category": "backend",
+      "framework": "google-apps-script",
+      "status": "LIVE",
+      "usage": "Pickup form \u2192 Sheets + auto-confirm email"
+    }
+  ]
+}

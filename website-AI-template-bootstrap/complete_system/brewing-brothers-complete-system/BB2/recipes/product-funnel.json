@@ -1,0 +1,35 @@
+{
+  "name": "product-funnel",
+  "version": "1.0",
+  "description": "One-page product sales funnel — Brewing Brothers primary recipe",
+  "cf_equivalent": "ClickFunnels Sales Funnel",
+  "getresponse_equivalent": "Full Sales Funnel — Sell a Product path",
+  "conversion_score_current": 4,
+  "conversion_score_target": 5,
+  "sections": [
+    { "order": 1, "section": "urgency-bar",    "pattern": "cta.json",           "status": "LIVE",        "cf_pattern": "CF-P5" },
+    { "order": 2, "section": "hero",           "pattern": "hero.json",          "status": "LIVE",        "cf_pattern": "CF-P1" },
+    { "order": 3, "section": "trust-badges",   "pattern": "cta.json",           "status": "LIVE",        "cf_pattern": "none" },
+    { "order": 4, "section": "benefits",       "pattern": null,                 "status": "LIVE",        "cf_pattern": "none" },
+    { "order": 5, "section": "testimonials",   "pattern": "testimonials.json",  "status": "LIVE",        "cf_pattern": "CF-P4" },
+    { "order": 6, "section": "cta-repeat",     "pattern": "cta.json",           "status": "LIVE",        "cf_pattern": "CF-P8" },
+    { "order": 7, "section": "pricing",        "pattern": "pricing.json",       "status": "PARTIAL",     "cf_pattern": "CF-P3" },
+    { "order": 8, "section": "pickup-form",    "pattern": "lead-form.json",     "status": "LIVE",        "cf_pattern": "CF lead" },
+    { "order": 9, "section": "faq",            "pattern": "faq.json",           "status": "LIVE",        "cf_pattern": "objection" },
+    { "order": 10,"section": "final-cta",      "pattern": "cta.json",           "status": "LIVE",        "cf_pattern": "CF-P8" },
+    { "order": 11,"section": "footer",         "pattern": null,                 "status": "LIVE",        "cf_pattern": "none" },
+    { "order": 12,"section": "sticky-mobile",  "pattern": "cta.json",           "status": "LIVE",        "cf_pattern": "CF-P8" }
+  ],
+  "missing_for_score_5": [
+    "Real Stripe Price IDs connected to Order Now buttons",
+    "Real customer testimonials (currently placeholder data)",
+    "Real product prices from client"
+  ],
+  "phase_3_additions": [
+    "Email capture popup with lead magnet (CF-P2)",
+    "Order bump at Stripe checkout (CF-P6)",
+    "Thank-you page upsell (CF-P7)"
+  ],
+  "next_action": "Add real Stripe product IDs to pricing.json tiers",
+  "sources": ["BB_PDF6 Section 5", "GetResponse full sales funnel architecture", "CF pattern extraction"]
+}

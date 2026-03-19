@@ -1,0 +1,40 @@
+{
+  "pattern": "lead-form",
+  "purpose": "Capture customer contact for pickup + email list",
+  "cf_equivalent": "CF-P2 Lead Magnet Gate + Lead Capture Form",
+  "variants": {
+    "pickup_reservation": {
+      "status": "LIVE",
+      "fields": [
+        "name",
+        "email",
+        "phone",
+        "quantity"
+      ],
+      "cta_text": "Reserve Pickup",
+      "action": "/api/reserve-pickup",
+      "confirmation": "/thank-you?type=pickup",
+      "backend": "Google Apps Script to Google Sheets",
+      "auto_email": "Apps Script MailApp sends confirmation automatically"
+    },
+    "email_capture_popup": {
+      "status": "Phase 4 NOT BUILT",
+      "fields": [
+        "email"
+      ],
+      "trigger": "exit-intent OR 30-second delay",
+      "incentive": "10% off first order OR free juice recipe PDF",
+      "cta_text": "Get My Discount",
+      "action": "/api/subscribe"
+    }
+  },
+  "rules": [
+    "Pickup form: 4 fields maximum \u2014 name, email, phone, quantity",
+    "Email popup: 1 field only \u2014 email. Friction kills conversion.",
+    "Always show what happens next: We will contact you within 24 hours",
+    "Mobile: stack fields vertically, full-width submit button"
+  ],
+  "brewing_brothers_fit": 5,
+  "conversion_impact": "HIGH",
+  "phase": 1
+}

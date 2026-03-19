@@ -1,0 +1,105 @@
+{
+  "last_updated": "2026-03",
+  "discipline": "Top 10 templates only. Score before analyzing. Signal over volume.",
+  "scoring_priority": [
+    "conversion_clarity",
+    "funnel_flow",
+    "mobile_usability",
+    "editing_simplicity",
+    "brand_fit"
+  ],
+  "templates": [
+    {
+      "id": "01-landingi-product",
+      "source": "landingi.com",
+      "framework": "html",
+      "license": "free-tier-study",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "features", "pricing", "testimonials", "cta"],
+      "brewing_brothers_fit": 5,
+      "status": "TO DOWNLOAD — free plan: 1 page, 500 visits (enough to study all 400+ templates)"
+    },
+    {
+      "id": "02-html5up-landed",
+      "source": "html5up.net",
+      "framework": "html-css",
+      "license": "CCA-3.0",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "features", "cta", "footer"],
+      "brewing_brothers_fit": 4,
+      "status": "TO DOWNLOAD"
+    },
+    {
+      "id": "03-html5up-editorial",
+      "source": "html5up.net",
+      "framework": "html-css",
+      "license": "CCA-3.0",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "sidebar", "articles", "footer"],
+      "brewing_brothers_fit": 3,
+      "status": "TO DOWNLOAD"
+    },
+    {
+      "id": "04-getresponse-product-page",
+      "source": "getresponse.com (free plan)",
+      "framework": "platform-study",
+      "license": "study-only-no-copy",
+      "conversion_target": "pattern-extraction-only",
+      "sections": ["hero", "offer-stack", "checkout", "thank-you"],
+      "brewing_brothers_fit": 5,
+      "note": "Study funnel builder interface — screenshot for pattern extraction. Free: 2,500 emails/month.",
+      "status": "STUDY — open free account, screenshot only"
+    },
+    {
+      "id": "05-shopify-taste-theme",
+      "source": "Shopify Free Theme Library",
+      "framework": "liquid",
+      "license": "study-only",
+      "conversion_target": "pattern-extraction-only",
+      "sections": ["hero", "product-grid", "testimonials", "email-signup"],
+      "brewing_brothers_fit": 5,
+      "note": "Taste theme: designed specifically for food and beverage brands. High contrast, clean.",
+      "status": "STUDY — screenshot sections for pattern extraction"
+    },
+    {
+      "id": "06-shopify-origin-theme",
+      "source": "Shopify Free Theme Library",
+      "framework": "liquid",
+      "license": "study-only",
+      "conversion_target": "pattern-extraction-only",
+      "sections": ["hero", "single-product", "cta", "story"],
+      "brewing_brothers_fit": 4,
+      "note": "Origin theme: single-product focus — ideal for makers. Brand story integration.",
+      "status": "STUDY"
+    },
+    {
+      "id": "07-mdb-ecommerce",
+      "source": "mdbootstrap.com (free tier)",
+      "framework": "bootstrap-5",
+      "license": "free-tier-study",
+      "conversion_target": "pattern-extraction-only",
+      "sections": ["product-detail", "checkout", "cart-drawer", "order-tracking"],
+      "brewing_brothers_fit": 3,
+      "note": "MDB eComm templates: Product Pages, Checkouts, Wishlists. 5,000+ UI components.",
+      "mdb_premium_plugins_noted": {
+        "data_forms": ["Table Editor", "File Upload", "Input Mask", "Multi-select", "WYSIWYG Editor"],
+        "visuals": ["Vector Maps", "Parallax", "Color Picker", "Lottie Animation"],
+        "utilities": ["Calendar", "Captcha", "Cookies Management", "Onboarding"],
+        "advanced": ["Organization Chart", "Tree View", "Storage Management"]
+      },
+      "status": "STUDY — extract checkout flow and cart drawer patterns"
+    },
+    {
+      "id": "08-html5up-phantom",
+      "source": "html5up.net",
+      "framework": "html-css",
+      "license": "CCA-3.0",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "multi-column", "features", "footer"],
+      "brewing_brothers_fit": 3,
+      "status": "TO DOWNLOAD — lower priority"
+    }
+  ],
+  "slots_remaining": 2,
+  "notes": "2 template slots reserved for Phase 4 after Stripe live. Do not fill until M10 complete."
+}

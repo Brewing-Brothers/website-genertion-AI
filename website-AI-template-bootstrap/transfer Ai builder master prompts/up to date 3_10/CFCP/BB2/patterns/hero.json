@@ -1,0 +1,34 @@
+{
+  "pattern": "hero",
+  "purpose": "Top funnel attention + immediate action",
+  "cf_equivalent": "CF-P1 Squeeze Page Hero",
+  "status": "LIVE",
+  "placement": "top of page, above fold",
+  "elements": [
+    "urgency_bar",
+    "headline",
+    "subheadline",
+    "primary_cta",
+    "secondary_cta",
+    "trust_badge_row",
+    "location_tag"
+  ],
+  "rules": [
+    "Primary CTA above fold \u2014 always",
+    "No navigation links \u2014 remove escape routes",
+    "Max 2 CTAs: Order Now (primary) + Reserve Pickup (secondary)",
+    "Location tag: USA shipping + Orangevale pickup = trust signal",
+    "Urgency bar above hero \u2014 countdown or batch notice"
+  ],
+  "tailwind_structure": {
+    "container": "max-w-5xl mx-auto px-6 py-12",
+    "headline": "text-4xl sm:text-5xl font-bold text-amber-900",
+    "subheadline": "text-lg text-amber-800 mt-3",
+    "cta_primary": "bg-amber-700 hover:bg-amber-800 text-white px-6 py-3 rounded-2xl font-semibold",
+    "cta_secondary": "border border-slate-300 bg-white px-6 py-3 rounded-2xl font-semibold",
+    "trust_badge": "inline-flex px-3 py-1 rounded-full text-sm bg-amber-100 text-amber-800"
+  },
+  "brewing_brothers_fit": 5,
+  "conversion_impact": "HIGH",
+  "phase": 1
+}

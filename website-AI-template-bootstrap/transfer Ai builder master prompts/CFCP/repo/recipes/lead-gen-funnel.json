@@ -1,0 +1,22 @@
+{
+  "name": "lead-gen-funnel",
+  "description": "Email capture funnel \u2014 use for Brewing Brothers newsletter/discount list",
+  "cf_equivalent": "CF-P2 Lead Magnet Gate",
+  "status": "Phase 4 \u2014 do NOT build before Stripe is live",
+  "sections": [
+    "hero",
+    "lead-magnet-offer",
+    "email-capture-form",
+    "confirmation"
+  ],
+  "lead_magnet_options": [
+    "10% off first order",
+    "Free juice recipe PDF",
+    "Notify me when Order Now goes live"
+  ],
+  "trigger_options": [
+    "exit-intent",
+    "30-second delay",
+    "scroll-to-pricing"
+  ]
+}

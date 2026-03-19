@@ -1,0 +1,48 @@
+{
+  "pattern": "pricing",
+  "purpose": "Product offer stack \u2014 increases perceived value",
+  "cf_equivalent": "CF-P3 Offer Stack",
+  "status": "PARTIAL \u2014 needs Stripe Price IDs and real prices from client",
+  "placement": "after testimonials section",
+  "tiers": [
+    {
+      "name": "Single Bottle",
+      "key": "single",
+      "placeholder_price": "$---",
+      "stripe_price_id": "price_REPLACE_SINGLE",
+      "note": "Best intro \u2014 try before committing",
+      "badge": null
+    },
+    {
+      "name": "6-Pack",
+      "key": "sixpack",
+      "placeholder_price": "$---",
+      "stripe_price_id": "price_REPLACE_SIXPACK",
+      "note": "Most popular \u2014 better value per bottle",
+      "badge": "MOST POPULAR"
+    },
+    {
+      "name": "12-Pack",
+      "key": "twelvepack",
+      "placeholder_price": "$---",
+      "stripe_price_id": "price_REPLACE_TWELVE",
+      "note": "Best value \u2014 stock up, free shipping",
+      "badge": "BEST VALUE"
+    }
+  ],
+  "rules": [
+    "Middle tier = anchor \u2014 highlight as Most Popular",
+    "Show per-bottle price on multi-packs to emphasize savings",
+    "CTA on each card triggers Stripe Checkout",
+    "Shipping note below grid: USA only"
+  ],
+  "stripe_checkout_route": "app/api/checkout/route.ts",
+  "brewing_brothers_fit": 5,
+  "conversion_impact": "CRITICAL",
+  "phase": 2,
+  "blockers": [
+    "Real prices from client",
+    "Stripe account created",
+    "Price IDs from Stripe dashboard"
+  ]
+}

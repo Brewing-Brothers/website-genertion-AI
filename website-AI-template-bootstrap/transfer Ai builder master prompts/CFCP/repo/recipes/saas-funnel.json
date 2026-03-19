@@ -1,0 +1,14 @@
+{
+  "name": "saas-funnel",
+  "description": "Reference recipe for future clients (not BB-specific)",
+  "status": "Reference only \u2014 not for BB",
+  "sections": [
+    "hero",
+    "benefits",
+    "social-proof",
+    "pricing",
+    "faq",
+    "cta"
+  ],
+  "note": "Use this structure when building funnels for non-product brands"
+}

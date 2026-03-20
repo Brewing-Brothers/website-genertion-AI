@@ -1,0 +1,33 @@
+{
+  "pattern": "faq",
+  "version": "1.0",
+  "purpose": "Handle objections before they become cart abandonment",
+  "cf_equivalent": "CF Objection Handler Section",
+  "brewing_brothers_fit": 5,
+  "status": "BUILT — accordion UI, needs content expansion",
+  "placement": "After pricing — before final CTA",
+  "questions": [
+    { "q": "Do you ship internationally?", "a": "No. USA-only shipping for now. We want to ensure quality through every leg of delivery." },
+    { "q": "Where is pickup located?", "a": "Orangevale, California. We'll confirm exact pickup timing and address via phone or email after your reservation." },
+    { "q": "How fresh is the juice when it arrives?", "a": "Small-batch pressed to order, shipped cold. Best consumed within 5–7 days of delivery." },
+    { "q": "What's your return policy?", "a": "We stand behind every bottle. If anything is wrong with your order, contact us within 48 hours and we'll make it right." },
+    { "q": "Can I pick up without ordering online?", "a": "Yes — use the Reserve Pickup form and we'll coordinate directly. Pay on pickup, no upfront payment required." },
+    { "q": "Is the payment secure?", "a": "Yes. We use Stripe — the same processor trusted by Amazon, Shopify, and millions of businesses worldwide." }
+  ],
+  "rules": [
+    "5–7 questions maximum for MVP",
+    "Answer every shipping question explicitly",
+    "Accordion UI: expand one at a time, default all closed",
+    "End section with CTA: Still have questions? Contact us",
+    "Mobile: accordion collapses for space efficiency"
+  ],
+  "ui_pattern": "accordion",
+  "tailwind_structure": {
+    "container": "divide-y divide-slate-100",
+    "question_button": "w-full flex items-center justify-between text-left py-4",
+    "question_text": "font-semibold text-slate-800 text-sm sm:text-base",
+    "toggle_icon": "text-amber-600 ml-4 text-lg flex-shrink-0",
+    "answer": "mt-2 text-slate-600 text-sm leading-relaxed"
+  },
+  "sources": ["CF objection handler", "GetResponse FAQ section", "BB_PDF6"]
+}

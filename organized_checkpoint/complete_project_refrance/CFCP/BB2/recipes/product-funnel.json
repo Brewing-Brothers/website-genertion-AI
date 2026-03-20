@@ -1,0 +1,99 @@
+{
+  "name": "product-funnel",
+  "description": "One-page product sales funnel \u2014 Brewing Brothers primary recipe",
+  "cf_equivalent": "ClickFunnels Sales Funnel",
+  "conversion_score_current": 4,
+  "conversion_score_target": 5,
+  "sections": [
+    {
+      "order": 1,
+      "section": "urgency-bar",
+      "pattern": "cta.json",
+      "status": "LIVE",
+      "note": "CF-P5 \u2014 8hr countdown or batch-limited text"
+    },
+    {
+      "order": 2,
+      "section": "hero",
+      "pattern": "hero.json",
+      "status": "LIVE",
+      "note": "CF-P1 \u2014 single headline + dual CTA above fold"
+    },
+    {
+      "order": 3,
+      "section": "trust-badges",
+      "pattern": "hero.json",
+      "status": "LIVE",
+      "note": "5 badges: USDA Organic, Cold-Pressed, Local CA Farm, USA Shipping, Secure Checkout"
+    },
+    {
+      "order": 4,
+      "section": "benefits",
+      "pattern": null,
+      "status": "LIVE",
+      "note": "3-card: Freshness / Transparency / Taste"
+    },
+    {
+      "order": 5,
+      "section": "testimonials",
+      "pattern": "testimonials.json",
+      "status": "LIVE (placeholder)",
+      "note": "CF-P4 \u2014 MUST get real quotes from client"
+    },
+    {
+      "order": 6,
+      "section": "cta-repeat",
+      "pattern": "cta.json",
+      "status": "LIVE",
+      "note": "CF-P8 \u2014 repeat CTA after social proof"
+    },
+    {
+      "order": 7,
+      "section": "pricing",
+      "pattern": "pricing.json",
+      "status": "PARTIAL",
+      "note": "CF-P3 \u2014 BLOCKED: needs Stripe Price IDs"
+    },
+    {
+      "order": 8,
+      "section": "cta-repeat",
+      "pattern": "cta.json",
+      "status": "LIVE",
+      "note": "CF-P8 \u2014 repeat CTA after pricing"
+    },
+    {
+      "order": 9,
+      "section": "pickup-form",
+      "pattern": "lead-form.json",
+      "status": "LIVE",
+      "note": "4-field form \u2192 Apps Script \u2192 Sheets"
+    },
+    {
+      "order": 10,
+      "section": "faq",
+      "pattern": "faq.json",
+      "status": "LIVE",
+      "note": "6 objection-handling questions"
+    },
+    {
+      "order": 11,
+      "section": "final-cta",
+      "pattern": "cta.json",
+      "status": "LIVE",
+      "note": "Dark amber-900 section with dual CTA"
+    },
+    {
+      "order": 12,
+      "section": "footer",
+      "pattern": null,
+      "status": "LIVE",
+      "note": "Brewing Brothers \u2014 Organic Juice \u2014 Orangevale CA"
+    }
+  ],
+  "missing_sections": [
+    "real testimonials (client action)",
+    "real prices (client action)",
+    "Stripe Price IDs (Phase 2)"
+  ],
+  "next_action": "Connect Stripe to Order Now buttons \u2014 get prices from client first"
+}

@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03",
+  "discipline": "Top 10 templates only. Score before analyzing. Never analyze 100+ at once.",
+  "scoring_rules_file": "../system/template_scoring_rules.md",
+  "scorecard_file": "../system/template_scorecard.csv",
+  "templates": [
+    {
+      "id": "01-landingi-product",
+      "source": "landingi.com",
+      "framework": "html",
+      "license": "free-tier-study",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "features", "pricing", "testimonials", "cta"],
+      "brewing_brothers_fit": 5,
+      "status": "TO DOWNLOAD — browse free tier at landingi.com/templates"
+    },
+    {
+      "id": "02-html5up-landed",
+      "source": "html5up.net",
+      "framework": "html-css",
+      "license": "CCA-3.0",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "features", "cta", "footer"],
+      "brewing_brothers_fit": 4,
+      "status": "TO DOWNLOAD — free at html5up.net/landed"
+    },
+    {
+      "id": "03-html5up-editorial",
+      "source": "html5up.net",
+      "framework": "html-css",
+      "license": "CCA-3.0",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "sidebar", "articles", "footer"],
+      "brewing_brothers_fit": 3,
+      "status": "TO DOWNLOAD — free at html5up.net/editorial"
+    },
+    {
+      "id": "04-getresponse-product-page",
+      "source": "getresponse.com (free plan)",
+      "framework": "platform-study",
+      "license": "study-only-no-copy",
+      "conversion_target": "pattern-extraction-only",
+      "sections": ["hero", "offer-stack", "checkout", "thank-you"],
+      "brewing_brothers_fit": 5,
+      "patterns_extracted": ["full-sales-funnel-architecture", "payment-processor-integration", "store-setup-flow"],
+      "status": "ANALYZED — see research/clickfunnels/getresponse_analysis.md"
+    },
+    {
+      "id": "05-html5up-phantom",
+      "source": "html5up.net",
+      "framework": "html-css",
+      "license": "CCA-3.0",
+      "conversion_target": "nextjs-tailwind",
+      "sections": ["hero", "gallery", "footer"],
+      "brewing_brothers_fit": 3,
+      "status": "TO DOWNLOAD"
+    }
+  ],
+  "next_templates_to_add": [
+    "ThemeWagon finance-tailwind",
+    "ThemeWagon learnhub",
+    "Landingi ecommerce template",
+    "HTML5UP Hyperspace",
+    "MDB Bootstrap product page"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "pattern": "faq",
+  "purpose": "Handle objections before they become cart abandonment",
+  "cf_equivalent": "Objection Handler Section",
+  "status": "LIVE \u2014 basic FAQ, needs expansion",
+  "placement": "After pricing \u2014 before final CTA",
+  "questions": [
+    {
+      "q": "Do you ship internationally?",
+      "a": "No. USA-only shipping for now.",
+      "objection": "shipping scope"
+    },
+    {
+      "q": "Where is pickup?",
+      "a": "Orangevale, California. We confirm pickup timing by phone/email.",
+      "objection": "pickup location clarity"
+    },
+    {
+      "q": "When will Order Now payments go live?",
+      "a": "Stripe checkout is being connected. Sign up for pickup in the meantime.",
+      "objection": "payment trust"
+    },
+    {
+      "q": "How fresh is the juice?",
+      "a": "Small-batch pressed to order. Ships cold. Best within 5-7 days of pressing.",
+      "objection": "product freshness"
+    },
+    {
+      "q": "What is your return policy?",
+      "a": "Fresh product \u2014 we stand behind quality. Contact us if anything is wrong.",
+      "objection": "risk reversal"
+    },
+    {
+      "q": "Do you offer subscriptions?",
+      "a": "Not yet \u2014 weekly batch pickups are available. Subscriptions coming soon.",
+      "objection": "repeat purchase path"
+    }
+  ],
+  "rules": [
+    "5-7 questions maximum for MVP",
+    "Answer every shipping question explicitly",
+    "End FAQ with a CTA: Still have questions? Contact us",
+    "Mobile: accordion collapse for space efficiency"
+  ],
+  "brewing_brothers_fit": 5,
+  "conversion_impact": "MEDIUM",
+  "phase": 1
+}

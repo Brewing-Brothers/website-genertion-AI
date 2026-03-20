@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "snippets": [
+    { "name": "urgency-countdown-bar", "category": "conversion", "framework": "tailwind+react", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "hero-dual-cta", "category": "conversion", "framework": "tailwind", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "trust-badge-row", "category": "social-proof", "framework": "tailwind", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "3-card-benefits", "category": "value-prop", "framework": "tailwind", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "testimonial-card-grid", "category": "social-proof", "framework": "tailwind", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "pricing-3-tier-anchor", "category": "conversion", "framework": "tailwind", "status": "PARTIAL", "file": "../app/page.tsx" },
+    { "name": "pickup-reservation-form", "category": "lead-capture", "framework": "tailwind+react", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "faq-accordion", "category": "objection-handling", "framework": "tailwind+react", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "final-cta-dark-section", "category": "conversion", "framework": "tailwind", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "sticky-mobile-cta-bar", "category": "conversion", "framework": "tailwind+react", "status": "LIVE", "file": "../app/page.tsx" },
+    { "name": "apps-script-webhook-api-route", "category": "backend", "framework": "nextjs", "status": "LIVE", "file": "../app/api/reserve-pickup/route.ts" }
+  ]
+}
